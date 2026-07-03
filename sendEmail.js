@@ -16,7 +16,8 @@ console.log(process.env.USER)
     from: 'tbtb@xpoforms.com',
     to: options.email,
     subject: options.subject,
-    text: options.message
+    text: options.message,
+    ...(options.html ? { html: options.html } : {}),
   };
   try {
 console.log("Entered")
